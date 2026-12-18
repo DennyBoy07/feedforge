@@ -153,7 +153,7 @@ Physical / external limits only — no code or capability gaps against the
 python3 -m pytest tests/ -q
 ```
 
-127 tests, offline only (tmp dirs, inline sample products, the bundled
+128 tests, offline only (tmp dirs, inline sample products, the bundled
 `examples/` feed; unreachable image URLs point at `127.0.0.1:1` so the
 placeholder path is exercised without any network).
 
