@@ -1,0 +1,82 @@
+{
+  "name": "sample-sale-design",
+  "category": "generic",
+  "size": [
+    1080,
+    1080
+  ],
+  "background": "#FFFFFF",
+  "accent": "#2563EB",
+  "text_color": "#111827",
+  "elements": [
+    {
+      "type": "product_image",
+      "field": "image_link",
+      "x": 90,
+      "y": 90,
+      "w": 900,
+      "h": 560,
+      "font_size": 0,
+      "color": "#FFFFFF",
+      "condition": null
+    },
+    {
+      "type": "title",
+      "field": "title",
+      "x": 90,
+      "y": 690,
+      "w": 900,
+      "h": 110,
+      "font_size": 44,
+      "color": "#111827",
+      "condition": null
+    },
+    {
+      "type": "price",
+      "field": "price",
+      "x": 90,
+      "y": 830,
+      "w": 420,
+      "h": 80,
+      "font_size": 56,
+      "color": "#2563EB",
+      "condition": null
+    },
+    {
+      "type": "badge",
+      "field": "sale_price",
+      "x": 760,
+      "y": 60,
+      "w": 260,
+      "h": 90,
+      "font_size": 44,
+      "color": "#DC2626",
+      "condition": {
+        "field": "sale_price",
+        "op": "exists"
+      }
+    },
+    {
+      "type": "brand",
+      "field": "brand",
+      "x": 90,
+      "y": 950,
+      "w": 500,
+      "h": 50,
+      "font_size": 30,
+      "color": "#6B7280",
+      "condition": null
+    },
+    {
+      "type": "delivery",
+      "field": "delivery_info",
+      "x": 600,
+      "y": 950,
+      "w": 390,
+      "h": 50,
+      "font_size": 26,
+      "color": "#6B7280",
+      "condition": null
+    }
+  ]
+}

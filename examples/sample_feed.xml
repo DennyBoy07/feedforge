@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+ <channel>
+  <title>FeedForge sample feed</title>
+  <link>https://example.com</link>
+  <description>Sample Google Shopping feed for FeedForge.</description>
+  <item>
+   <g:id>ELEC-001</g:id>
+   <g:title>Wireless Noise-Cancelling Headphones</g:title>
+   <g:description>Over-ear Bluetooth headphones with 40-hour battery life and active noise cancelling.</g:description>
+   <g:link>https://example.com/products/headphones</g:link>
+   <g:image_link>https://example.com/images/ELEC-001.jpg</g:image_link>
+   <g:brand>SoundWave</g:brand>
+   <g:product_type>Electronics &gt; Audio</g:product_type>
+   <g:availability>in stock</g:availability>
+   <g:condition>new</g:condition>
+   <g:gtin>850012345678</g:gtin>
+   <g:price>129.99 USD</g:price>
+   <g:sale_price>89.99 USD</g:sale_price>
+   <g:sale_price_effective_date>2026-12-01T00:00:00/2026-12-31T23:59:59</g:sale_price_effective_date>
+  </item>
+  <item>
+   <g:id>FASH-001</g:id>
+   <g:title>Classic Denim Jacket</g:title>
+   <g:description>Relaxed-fit denim jacket in washed indigo with button front.</g:description>
+   <g:link>https://example.com/products/denim-jacket</g:link>
+   <g:image_link>https://example.com/images/FASH-001.jpg</g:image_link>
+   <g:brand>UrbanThread</g:brand>
+   <g:product_type>Fashion &gt; Jackets</g:product_type>
+   <g:availability>in stock</g:availability>
+   <g:condition>new</g:condition>
+   <g:gtin>850012345681</g:gtin>
+   <g:price>89.50 USD</g:price>
+   <g:sale_price>64.99 USD</g:sale_price>
+  </item>
+  <item>
+   <g:id>FOOD-001</g:id>
+   <g:title>Organic Cold Brew Coffee 1L</g:title>
+   <g:description>Smooth cold brew made from single-origin organic beans.</g:description>
+   <g:link>https://example.com/products/cold-brew</g:link>
+   <g:image_link>https://example.com/images/FOOD-001.jpg</g:image_link>
+   <g:brand>Bean &amp; Co</g:brand>
+   <g:product_type>Food &gt; Coffee</g:product_type>
+   <g:availability>in stock</g:availability>
+   <g:condition>new</g:condition>
+   <g:price>14.99 USD</g:price>
+   <g:sale_price>11.99 USD</g:sale_price>
+  </item>
+  <item>
+   <g:id>BEAU-001</g:id>
+   <g:title>Vitamin C Face Serum 30ml</g:title>
+   <g:description>Brightening vitamin C serum with hyaluronic acid for daily glow.</g:description>
+   <g:link>https://example.com/products/vitamin-c-serum</g:link>
+   <g:image_link>https://example.com/images/BEAU-001.jpg</g:image_link>
+   <g:brand>GlowLab</g:brand>
+   <g:product_type>Beauty &gt; Skincare</g:product_type>
+   <g:availability>in stock</g:availability>
+   <g:condition>new</g:condition>
+   <g:gtin>850012345685</g:gtin>
+   <g:price>29.99 USD</g:price>
+   <g:sale_price>22.49 USD</g:sale_price>
+  </item>
+  <item>
+   <g:id>TOOL-001</g:id>
+   <g:title>Cordless Drill Driver 20V</g:title>
+   <g:description>20V cordless drill with 2 batteries, fast charger and 13mm chuck.</g:description>
+   <g:link>https://example.com/products/drill-20v</g:link>
+   <g:image_link>https://example.com/images/TOOL-001.jpg</g:image_link>
+   <g:brand>ForgePro</g:brand>
+   <g:product_type>Tools &gt; Power Tools</g:product_type>
+   <g:availability>in stock</g:availability>
+   <g:condition>new</g:condition>
+   <g:gtin>850012345686</g:gtin>
+   <g:price>99.00 USD</g:price>
+   <g:sale_price>74.99 USD</g:sale_price>
+  </item>
+  <item>
+   <g:id>ELEC-002</g:id>
+   <g:title>4K Smart TV 55-inch</g:title>
+   <g:description>55-inch 4K HDR smart TV with voice remote and streaming apps built in.</g:description>
+   <g:link>https://example.com/products/tv-55</g:link>
+   <g:image_link>https://example.com/images/ELEC-002.jpg</g:image_link>
+   <g:brand>VisionPro</g:brand>
+   <g:product_type>Electronics &gt; TVs</g:product_type>
+   <g:availability>in stock</g:availability>
+   <g:condition>new</g:condition>
+   <g:gtin>850012345679</g:gtin>
+   <g:price>499.00 USD</g:price>
+  </item>
+ </channel>
+</rss>
